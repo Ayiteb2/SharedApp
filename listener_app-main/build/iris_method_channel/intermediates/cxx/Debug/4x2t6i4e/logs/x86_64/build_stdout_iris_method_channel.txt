@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\Ayite\AppData\Local\Pub\Cache\hosted\pub.dev\iris_method_channel-2.2.2\android\.cxx\Debug\4x2t6i4e\x86_64'
+[1/1] Linking CXX shared library "C:\Users\Ayite\Documents\Flutter Config\listener_app-main 0.1\listener_app-main\build\iris_method_channel\intermediates\cxx\Debug\4x2t6i4e\obj\x86_64\libiris_method_channel.so"

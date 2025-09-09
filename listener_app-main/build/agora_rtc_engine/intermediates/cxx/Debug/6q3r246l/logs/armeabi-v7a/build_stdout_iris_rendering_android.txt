@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\Ayite\AppData\Local\Pub\Cache\hosted\pub.dev\agora_rtc_engine-6.5.2\android\.cxx\Debug\6q3r246l\armeabi-v7a'
+[1/1] Linking CXX shared library "C:\Users\Ayite\Documents\Flutter Config\listener_app-main 0.1\listener_app-main\build\agora_rtc_engine\intermediates\cxx\Debug\6q3r246l\obj\armeabi-v7a\libiris_rendering_android.so"
